@@ -40,7 +40,7 @@ Réaliser un diagramme de classes comprenant:
 
 ## Étape 2 - Traduction en Python
 
-La seconde étape consiste à créer le code modélisé à la partie précédente.
+La seconde étape consiste à créer le code modélisé à la partie précédente dans un fichier bibliotheque.py.
 
 ## Etape 3 - Ajout d'exceptions
 
